@@ -378,7 +378,7 @@ outputs/predictions/
 A video explanation of the code, workflow and results is available here:
 
 ```text
-[ADD YOUR VIDEO LINK HERE]
+[(https://youtu.be/PG7lxOYiWqg)]
 ```
 
 The video explains:
