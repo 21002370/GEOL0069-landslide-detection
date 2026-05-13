@@ -1,0 +1,2 @@
+precision,recall,f1_score,iou,training_time_seconds,number_training_patches,number_test_patches,number_training_pixels,number_test_pixels
+0.3728905333453659,0.9001443237208289,0.527330881942395,0.3580783187997617,165.28773665428162,400,100,325401,1638400
